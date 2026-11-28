@@ -1,6 +1,6 @@
 //! synth - a design room for synthetic DNA: optimizes a coding sequence for the selected host, removes unwanted restriction digestion sites, holds GC in thermodynamically favorable range.
 //!
-//! Wetware pipeline (see [`AGENTS.md`](https://github.com/wetware-hq/synth/blob/main/AGENTS.md) and `README.md`):
+//! Wetware pipeline (see [`AGENTS.md`](https://github.com/wetwareorg/synth/blob/main/AGENTS.md) and `README.md`):
 //!
 //! ```text
 //! seek frame (phase: filled)  →  synth  →  optimised seek frame
@@ -9,7 +9,7 @@
 //! ```
 //!
 //! synth does **not** set release policy. Hosts must route optimised sequences through
-//! [`bloc screen`](https://github.com/wetware-hq/bloc) and call [`enforce_synthesis_gate`]
+//! [`bloc screen`](https://github.com/wetwareorg/bloc) and call [`enforce_synthesis_gate`]
 //! before synthesis.
 //!
 //! # Example
