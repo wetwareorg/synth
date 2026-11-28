@@ -9,7 +9,7 @@
   "properties": {
     "frame": {
       "type": "object",
-      "description": "Seek frame (see wetware-hq/seek schema/frame.schema.json). kind MUST be DNA for CDS optimisation.",
+      "description": "Seek frame (see wetwareorg/seek schema/frame.schema.json). kind MUST be DNA for CDS optimisation.",
       "required": ["id", "kind", "topo", "seq", "features", "want", "forbid", "phase"],
       "properties": {
         "id": { "type": "string" },

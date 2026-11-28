@@ -1,4 +1,4 @@
-//! [bloc](https://github.com/wetware-hq/bloc) design specification (`spec_version` `0.1.0`).
+//! [bloc](https://github.com/wetwareorg/bloc) design specification (`spec_version` `0.1.0`).
 
 use crate::seek_frame::{FrameKind, SeekFrame};
 use serde::{Deserialize, Serialize};

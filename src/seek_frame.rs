@@ -1,4 +1,4 @@
-//! [Seek](https://github.com/wetware-hq/seek) frame types ([`frame.schema.json`](https://github.com/wetware-hq/seek/blob/main/schema/frame.schema.json)).
+//! [Seek](https://github.com/wetwareorg/seek) frame types ([`frame.schema.json`](https://github.com/wetwareorg/seek/blob/main/schema/frame.schema.json)).
 
 use crate::optimize::{OptimizeError, OptimizeOptions, gc_content, optimize_cds};
 use serde::{Deserialize, Serialize};

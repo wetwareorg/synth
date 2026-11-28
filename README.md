@@ -102,7 +102,7 @@ For Seek frame input, the main output is another Seek frame with the same struct
 
 A bloc design specification is JSON for `bloc screen`, with `spec_version` `"0.1.0"` (Rust type `DesignSpec`). `construct_id` equals the frame `id`. Each feature with `type` CDS becomes a fragment; when `start` and `end` are present, the fragment sequence is the slice of `seq` using one-based inclusive coordinates. When no CDS features exist, the program emits one fragment with role `cds` and alphabet `dna` over the full `seq`. On the CLI, `--design-spec` writes this file with `designer.agent` `synth`, `designer.human` `wetware`, `intended_function` reporter, `intended_bsl` BSL-1, and `not_for_synthesis` true; `chassis` comes from `resolve_bloc_chassis` applied to `--host`. FASTA output keeps the same format except each record id gains the suffix `_opt`.
 
-Published JSON schemas include the [Seek frame](https://github.com/wetware-hq/seek/blob/main/schema/frame.schema.json), [bloc design_spec](https://github.com/wetware-hq/bloc/blob/main/schemas/design_spec.schema.json), [bloc verdict](https://github.com/wetware-hq/bloc/blob/main/schemas/verdict.schema.json), and [optimise request](schema/optimize_request.schema.json).
+Published JSON schemas include the [Seek frame](https://github.com/wetwareorg/seek/blob/main/schema/frame.schema.json), [bloc design_spec](https://github.com/wetwareorg/bloc/blob/main/schemas/design_spec.schema.json), [bloc verdict](https://github.com/wetwareorg/bloc/blob/main/schemas/verdict.schema.json), and [optimise request](schema/optimize_request.schema.json).
 
 ### Gate
 
@@ -133,7 +133,7 @@ Bulk files from the CoCoPUTs download tab are preferred when refreshing; the cur
 ### Build
 
 ```bash
-git clone https://github.com/wetware-hq/synth.git
+git clone https://github.com/wetwareorg/synth.git
 cd synth
 cargo build --release
 ./target/release/synth examples/gfp_frame.json --host e_coli_k12 -o optimised.json
@@ -187,7 +187,7 @@ These are provenance pointers and format definitions, not citations and not evid
 - NCBI standard genetic code, translation table 1 — [The Genetic Codes](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi?mode=c). Translation in every station follows this table.
 - CoCoPUTs / HIVE-CUTs database — [DNA HIVE](https://dnahive.fda.gov/dna.cgi?cmd=cuts_main), taxids 511145, 4932 and 9606, retrieved 2026-10-11. The vendored genomic snapshots the codon tables are compiled from; the peer-reviewed description is the Alexaki entry above.
 - [Edinburgh Genome Foundry codon-usage-tables](https://github.com/Edinburgh-Genome-Foundry/codon-usage-tables) — the documented Kazusa-derived fallback used only if CoCoPUTs is unavailable at regeneration time; not the vendored data.
-- Document formats the bench reads and writes: [Seek frame schema](https://github.com/wetware-hq/seek/blob/main/schema/frame.schema.json), [bloc design_spec schema](https://github.com/wetware-hq/bloc/blob/main/schemas/design_spec.schema.json), [bloc verdict schema](https://github.com/wetware-hq/bloc/blob/main/schemas/verdict.schema.json).
+- Document formats the bench reads and writes: [Seek frame schema](https://github.com/wetwareorg/seek/blob/main/schema/frame.schema.json), [bloc design_spec schema](https://github.com/wetwareorg/bloc/blob/main/schemas/design_spec.schema.json), [bloc verdict schema](https://github.com/wetwareorg/bloc/blob/main/schemas/verdict.schema.json).
 
 ### Unsupported claims (no peer-reviewed support)
 

@@ -1,4 +1,4 @@
-//! Wetware [bloc](https://github.com/wetware-hq/bloc) handoff types (design_spec `0.1.0`, verdict gate).
+//! Wetware [bloc](https://github.com/wetwareorg/bloc) handoff types (design_spec `0.1.0`, verdict gate).
 
 mod design_spec;
 mod verdict;
