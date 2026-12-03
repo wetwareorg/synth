@@ -1,3 +1,7 @@
+> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+>
+> Archived domain prototype; core stack lives in [`wetwareorg/web`](https://github.com/wetwareorg/web) and [`wetwareorg/procedure`](https://github.com/wetwareorg/procedure).
+
 # synth
 
 synth is an environment: a molecular cloning bench you drive from a terminal. Every capability is a small single-purpose command over a plain-text sequence record, composable by a person or by an agent. There is no graphical interface, no interactive editor and no network call at run time.
